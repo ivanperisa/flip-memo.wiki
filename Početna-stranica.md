@@ -1,0 +1,2 @@
+# OPIS
+FlipMemo je aplikacija.
