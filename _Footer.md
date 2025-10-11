@@ -1,1 +1,1 @@
-Strukani
+Štrukani
