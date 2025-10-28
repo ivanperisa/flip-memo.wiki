@@ -8,7 +8,7 @@
 > **Ivan Periša** - voditelj, backend  
 > **Leon Lužaić** - frontend  
 > **Karlo Jularić** - backend  
-> **Barbara Lešković** - frontend  
+> **Barbara Lešković** - frontend/dizajn  
 > **Karim Krklec** - frontend  
 > **Martin Saraga** - baza  
 > **Ivan Dundović** - backend  
