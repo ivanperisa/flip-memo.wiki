@@ -52,4 +52,8 @@
 
 1. Programsko inženjerstvo, FER ZEMRIS, http://www.fer.hr/predmet/proinz
 
+2. Tailwind dokumentacija, "Tailwind", [Online] Dostupno: https://tailwindcss.com/
+   [Datum pristupa: 13. studenoga 2025.]
+
+
 
