@@ -46,7 +46,9 @@
 | 0.5.3  | Dorađene ključne funkcionalnosti i dijagrami          | I. Dundović | 13.11.2025. |
 | 0.5.4  | Ispravljene upute za puštanje u pogon                 | I. Periša   | 13.11.2025. |
 | 0.5.5  | Ispravljene tablice baze i opisi                      | I. Periša   | 13.11.2025. |
-
+| 0.5.6  | Dodani novi DTO-ovi i opisi                           | I. Periša   | 13.11.2025. |
+| 0.5.7  | Dodani novi Interface/Service i opisi                 | I. Periša   | 13.11.2025. |
+| 0.5.8  | Dodani novi Controlleri i opisi                       | I. Periša   | 13.11.2025. |
 
 
 
