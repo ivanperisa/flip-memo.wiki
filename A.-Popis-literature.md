@@ -46,4 +46,10 @@
 9. Vite, "Vite," [Online] Dostupno: https://vitejs.dev/  
    [Datum pristupa: 13. studenoga 2025.]
 
+---
+
+## Korišteni izvori
+
+1. Programsko inženjerstvo, FER ZEMRIS, http://www.fer.hr/predmet/proinz
+
 
