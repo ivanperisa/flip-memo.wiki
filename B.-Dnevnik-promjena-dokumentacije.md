@@ -1,6 +1,6 @@
 | Rev.  | Opis promjene/dodatka         | Autori         | Datum       |
 |-------|-------------------------------|----------------|-------------|
-| 0,1    | Napravljen predložak za Wiki                          | K. Jularić  | 11.10.2025. |
+| 0.1    | Napravljen predložak za Wiki                          | K. Jularić  | 11.10.2025. |
 | 0.2.1  | Dodan opis rada aplikacije                            | I. Dundović | 20.10.2025. |
 | 0.2.2  | Napravljeni funkcionalni i ostali zahtjevi            | I. Dundović | 21.10.2025. |
 | 0.2.3  | Dodani dionici i zahtjevi za održavanje               | I. Dundović | 21.10.2025. |
