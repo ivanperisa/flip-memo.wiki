@@ -108,4 +108,4 @@ Broj u tablici predstavlja broj sati, ukoliko je ćelija prazna to znači da čl
 | Dizajn aplikacije              |           |             | 1         |           | 18          | 1          | 1         |
 | Deployment                     | 6         |             |           |           |             | 2          | 1         |
 | Dnevnik sastajanja             | 1         | 1           | 1         | 3         | 2           | 1          | 1         |
-|                                | 69        | 47          | 48        | 44        | 43          | 44         | 44        |
+
