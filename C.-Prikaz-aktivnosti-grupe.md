@@ -15,7 +15,6 @@
 > * Dogovor oko rada na dizajnu UI
 > * Definiranje funkcijskih i nefunkcijskih zahtjeva aplikacije
 > * Definiranje razrada UML use case i sekvencijskih dijagrama
-> * Konzultacije vezano za dokumentaciju na projektu
 
 3. sastanak
 * Datum: 23. listopad 2025.
@@ -25,3 +24,25 @@
 > * Diskusija o arhitekturi baze podataka
 > * Dogovor oko backend arhitekture
 
+4. sastanak
+* Datum: 5. studeni 2025.
+* Prisustvovali: L. Lužaić, K. Krklec, I. Dundović
+* Teme sastanka:
+> * Konzultacije sa asistentom
+> * Dogovor oko nastavka rada dokumentacije
+
+5. sastanak
+* Datum: 8. studeni 2025.
+* Prisustvovali: I. Periša, L. Lužaić, K. Jularić, K. Krklec, I. Dundović
+* Teme sastanka:
+> * Obavljen prvi deploy aplikacije
+> * Dogovorene funkcionalnosti koje će biti prezentirane
+> * Raspodjela popravka manjih bugova
+
+6. sastanak
+* Datum: 11. studeni 2025.
+* Prisustvovali: I. Periša, L. Lužaić, K. Jularić, K. Krklec, I. Dundović, M. Saraga, B. Lešković
+* Teme sastanka:
+> * Dodatne funkcionalnosti dogovorene
+> * Dogovor oko postavljanja finalne verzije dokumentacije
+> * Međusobno pojašnjenje svih dijelova aplikacije
