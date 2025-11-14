@@ -1,3 +1,5 @@
+## Dnevnik sastajanja
+
 1. sastanak
 * Datum: 9. listopad 2025.
 * Prisustvovali: I. Periša, L. Lužaić, K. Jularić, B. Lešković, K. Krklec, M. Saraga, I. Dundović
@@ -46,3 +48,41 @@
 > * Dodatne funkcionalnosti dogovorene
 > * Dogovor oko postavljanja finalne verzije dokumentacije
 > * Međusobno pojašnjenje svih dijelova aplikacije
+
+---
+
+## Plan rada
+
+| Tjedan | Aktivnost na projektu                               | Angažirani članovi                                         |
+|--------|-----------------------------------------------------|------------------------------------------------------------|
+| 2      | - uspostava komunikacije tima                       | svi članovi                                                |
+|        | - određivanje koordinatora i uspostava repozitorija | I. Periša                                                  |
+|        | - podjela rada                                      | svi članovi                                                |
+|        | - definiran dizajn izgleda aplikacije               | B. Lešković                                                |
+|        | - definirana struktura baze podataka                | M. Saraga                                                  |
+|        | - početak pisanja dokumentacije                     | I. Dundović                                                |
+|        | - određena arhitektura sustava                      | I. Periša, K. Jularić                                      |
+| 3      | - napravljena baza podataka                         | M. Saraga, K.Jularić                                       |
+|        | - implementacija JWT i dodavanje kontrolera         | I. Periša, K. Krklec                                       |
+|        | - uspostava React načina rada                       | K. Krklec, L. Lužaić                                       |
+|        | - rad na dokumentaciji                              | I. Dundović, L. Lužaić, B. Lešković, K. Jularić            |
+| 4      | - dodan docker                                      | I. Periša                                                  |
+|        | - implementirane funkcionalnosti korisnika          | I. Dundović, I. Periša                                     |
+|        | - povezana baza s aplikacijom                       | M. Saraga                                                  |
+|        | - dodana autentikacija korisnika                    | K. Jularić, K.Krklec                                       |
+| 5      | - upotpunjena dokumentacija                         | B. Lešković, I.Dundović, K. Jularić, L. Lužaić, M.Saraga   |
+|        | - definiran dizajn admin funckionalnosti            | B. Lešković                                                |
+| 6      | - rad na dokumentaciji                              | I. Periša, L. Lužaić, I. Dundović, K. Jularić, B. Lešković |
+|        | - opis projektnog zadatka                           | I. Dundović                                                |
+|        | - implementirana Oauth 2.0 prijava                  | K. Krklec, I. Periša                                       |
+|        | - promjena na bazi podataka i dokumentacija         | M. Saraga, K.Jularić                                       |
+|        | - dodana mogućnost logina pomoću Google-a           | I. Dundović, K. Jularić                                    |
+|        | - stvoren responzivni dizajn stranice               | K. Krklec, L. Lužaić, B. Lešković                          |
+|        | - spajanje frontend i backend                       | I. Periša, K. Krklec, L. Lužaić                            |
+| 7      | - implementiran dohvat riječi                       | I. Periša                                                  |
+|        | - implementirano upravljanje korisnicima            | K. Krklec, L. Lužaić                                       |
+|        | - implementirano upravljanje rječnicima i riječima  | L. Lužaić                                                  |
+|        | - implemetniran predložak stranice za svaki mod     | B. Lešković                                                |
+|        | - dopuna dokumentacije aktivnosti                   | M. Saraga                                                  |
+|        | - postavljene izmjene dokumentacija                 | K. Krklec                                                  |
+
