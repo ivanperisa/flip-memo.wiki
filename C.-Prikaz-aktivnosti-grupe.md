@@ -86,3 +86,26 @@
 |        | - dopuna dokumentacije aktivnosti                   | M. Saraga                                                  |
 |        | - postavljene izmjene dokumentacija                 | K. Krklec                                                  |
 
+---
+
+## Tablica aktivnosti
+
+Broj u tablici predstavlja broj sati, ukoliko je ćelija prazna to znači da član tima nije bio uključen u zadatak
+
+| ZADATAK                        | I. Periša | I. Dundović | K. Krklec | M. Saraga | B. Lešković | K. Jularić | L. Lužaić |
+|--------------------------------|-----------|-------------|-----------|-----------|-------------|------------|-----------|
+| Upravljanje projektom          | 15        |             |           |           |             |            |           |
+| Opis projektnog zadatka        |           | 4           |           |           |             |            |           |
+| Analiza zahtjeva               | 2         | 8           |           |           |             |            |           |
+| Specifikacije zahtjeva sustava | 2         | 10          |           |           |             |            | 10        |
+| Arhitektura i dizajn sustava   |           |             |           | 6         | 12          | 5          |           |
+| Sekvencijski dijagrami         |           | 8           |           |           |             |            | 8         |
+| Ostali dijagrami               |           | 6           |           | 4         |             | 12         | 8         |
+| Baza podataka                  | 1         |             |           | 25        |             | 4          |           |
+| Dokumentacija - ostalo         | 2         | 2           | 6         | 4         | 3           | 3          |           |
+| Rad na frontend                |           |             | 40        |           | 8           |            | 15        |
+| Rad na backend                 | 40        | 8           |           | 2         |             | 16         |           |
+| Dizajn aplikacije              |           |             | 1         |           | 18          | 1          | 1         |
+| Deployment                     | 6         |             |           |           |             | 2          | 1         |
+| Dnevnik sastajanja             | 1         | 1           | 1         | 3         | 2           | 1          | 1         |
+|                                | 69        | 47          | 48        | 44        | 43          | 44         | 44        |
