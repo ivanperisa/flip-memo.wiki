@@ -49,6 +49,15 @@
 > * Dogovor oko postavljanja finalne verzije dokumentacije
 > * Međusobno pojašnjenje svih dijelova aplikacije
 
+7. sastanak
+* Datum: 15. siječnja 2026.
+* Prisustvovali: I. Periša, L. Lužaić, K. Jularić, K. Krklec, I. Dundović, M. Saraga, B. Lešković
+* Teme sastanka:
+> * Raspodijeljeni posao usavršavanja funkcionalnost frontenda
+> * Rasprava o poznavanju rada backenda
+> * Odlučene poboljšane funkcionalnosti
+> * Dogovor oko podjele pisanja dokumentacije
+
 ---
 
 ## Plan rada
