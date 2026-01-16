@@ -49,7 +49,7 @@
 | 0.5.6  | Dodani novi DTO-ovi i opisi                           | I. Periša   | 13.11.2025. |
 | 0.5.7  | Dodani novi Interface/Service i opisi                 | I. Periša   | 13.11.2025. |
 | 0.5.8  | Dodani novi Controlleri i opisi                       | I. Periša   | 13.11.2025. |
-
+| 1.0    | Prva predaja dokumentacije                            | svi članovi | 14.11.2025. |
 
 
 
