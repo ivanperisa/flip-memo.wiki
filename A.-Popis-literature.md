@@ -1,7 +1,3 @@
-# A.Popis literature
-
----
-
 ## Literatura
 
 ### Reference
