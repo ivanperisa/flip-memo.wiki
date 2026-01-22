@@ -50,7 +50,7 @@
 | 0.5.7  | Dodani novi Interface/Service i opisi                 | I. Periša   | 13.11.2025. |
 | 0.5.8  | Dodani novi Controlleri i opisi                       | I. Periša   | 13.11.2025. |
 | 1.0    | Prva predaja dokumentacije                            | svi članovi | 14.11.2025. |
-
+| 1.5.1  | Usklađeni DTO-ovi, kontroleri i servisi (i opisi)     | I. Periša   | 22.01.2026. |
 
 
 
