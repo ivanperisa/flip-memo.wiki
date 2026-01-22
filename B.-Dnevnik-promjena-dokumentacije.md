@@ -50,7 +50,9 @@
 | 0.5.7  | Dodani novi Interface/Service i opisi                 | I. Periša   | 13.11.2025. |
 | 0.5.8  | Dodani novi Controlleri i opisi                       | I. Periša   | 13.11.2025. |
 | 1.0    | Prva predaja dokumentacije                            | svi članovi | 14.11.2025. |
-| 1.5.1  | Usklađeni DTO-ovi, kontroleri i servisi (i opisi)     | I. Periša   | 22.01.2026. |
+| 1.5.1  | Usklađeni dijagrami razreda i opisi                   | M. Saraga   | 21.01.2026. |
+| 1.5.2  | Usklađeni DTO-ovi, kontroleri i servisi (i opisi)     | I. Periša   | 22.01.2026. |
+| 1.5.3  | Ažurirane upute za puštanje u pogon                   | I. Periša   | 22.01.2026. |
 
 
 
