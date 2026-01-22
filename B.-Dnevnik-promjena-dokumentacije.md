@@ -53,6 +53,7 @@
 | 1.5.1  | Usklađeni dijagrami razreda i opisi                   | M. Saraga   | 21.01.2026. |
 | 1.5.2  | Usklađeni DTO-ovi, kontroleri i servisi (i opisi)     | I. Periša   | 22.01.2026. |
 | 1.5.3  | Ažurirane upute za puštanje u pogon                   | I. Periša   | 22.01.2026. |
+| 1.5.4  | Ažurirane korištene tehnologije                       | I. Periša   | 22.01.2026. |
 
 
 
