@@ -54,9 +54,18 @@
 * Prisustvovali: I. Periša, L. Lužaić, K. Jularić, K. Krklec, I. Dundović, M. Saraga, B. Lešković
 * Teme sastanka:
 > * Raspodijeljeni posao usavršavanja funkcionalnost frontenda
-> * Rasprava o poznavanju rada backenda
+> * Dogovor o finalnom izgledu backenda
 > * Odlučene poboljšane funkcionalnosti
 > * Dogovor oko podjele pisanja dokumentacije
+
+8. sastanak
+* Datum: 20. siječnja 2026.
+* Prisustvovali: I. Periša, L. Lužaić, K. Jularić, K. Krklec, I. Dundović, M. Saraga, B. Lešković
+* Teme sastanka:
+> * Završen rad na backendu
+> * Deployanje aplikacije
+> * Dogovoreni sitni detalji izgleda stranice
+> * Započet finalni pregled cijele dokumentacije
 
 ---
 
