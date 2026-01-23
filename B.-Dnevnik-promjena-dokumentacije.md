@@ -50,10 +50,24 @@
 | 0.5.7  | Dodani novi Interface/Service i opisi                 | I. Periša   | 13.11.2025. |
 | 0.5.8  | Dodani novi Controlleri i opisi                       | I. Periša   | 13.11.2025. |
 | 1.0    | Prva predaja dokumentacije                            | svi članovi | 14.11.2025. |
-| 1.5.1  | Usklađeni dijagrami razreda i opisi                   | M. Saraga   | 21.01.2026. |
-| 1.5.2  | Usklađeni DTO-ovi, kontroleri i servisi (i opisi)     | I. Periša   | 22.01.2026. |
-| 1.5.3  | Ažurirane upute za puštanje u pogon                   | I. Periša   | 22.01.2026. |
-| 1.5.4  | Ažurirane korištene tehnologije                       | I. Periša   | 22.01.2026. |
+| 1.0.1  | Napravljen dijagram razmještaja             | K. Jularić | 7.1.2026.  |
+| 1.0.2  | Objavljeno ispitivanje komponenata          | K. Jularić | 12.1.2026. |
+| 1.0.3  | Izrađen dijagram komponenti                 | I.Dundović | 13.1.2026. |
+| 1.0.4  | Ažurirani kontroleri i arhitekura           | K. Jularić | 13.1.2026. |
+| 1.0.5  | Napisan zaključak i budući rad              | B.Lešković | 15.1.2026. |
+| 1.1.0  | Dodani opisi testiranja                     | B.Lešković | 18.1.2026. |
+| 1.1.1  | Ažurirani DTO i servisi                     | M.Saraga   | 19.1.2026. |
+| 1.1.2  | Objavljeno ispitivanje sustava              | M.Saraga   | 21.1.2026. |
+| 1.1.3  | Ažurirani DTO, opisi i servisi              | I.Periša   | 22.1.2026. |
+| 1.1.4  | Oblikovano ispitivanje komponenata sustava  | B.Lešković | 22.1.2026. |
+| 1.1.5  | Izrada prezentacije                         | B.Lešković | 23.1.2026. |
+| 1.1.6  | Posljednje ažuriranje dokumentacije baze    | M.Saraga   | 23.1.2026. |
+| 1.1.7  | Posljenje ažuriranje korištenih tehnologija | I.Periša   | 23.1.2026. |
+| 1.1.8  | Ažurirane upute puštanja u pogon            | I.Periša   | 23.1.2026. |
+| 1.1.9  | Dodane neimplementirane funkcionalnosti     | K. Jularić | 23.1.2026. |
+| 1.1.10 | Izrađena prezentacija                       | B.Lešković | 23.1.2026. |
+| 1.1.11 | Postavljena aktivnost na wiki               | M.Saraga   | 23.1.2026. |
+
 
 
 
