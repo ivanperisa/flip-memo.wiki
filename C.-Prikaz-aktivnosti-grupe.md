@@ -103,6 +103,28 @@
 |        | - implemetniran predložak stranice za svaki mod     | B. Lešković                                                |
 |        | - dopuna dokumentacije aktivnosti                   | M. Saraga                                                  |
 |        | - postavljene izmjene dokumentacija                 | K. Krklec                                                  |
+| 8  | -usklađivanje dokumentacije s aplikacijom         | K.Jularić, I.Dundović, B. Lešković |
+|    | -implementiran mod određivanje prijevoda riječi   | I.Dundović, L.Lužaić, K. Krklec    |
+| 9  | - ažuriran email servis                           | I.Periša                           |
+|    | - napravljen mod slušanja/izgovora                | K.Jularić                          |
+| 10 | -provedeni testovi ispitivanja komponenata        | K.Jularić, I.Dundović              |
+|    | - ažurirani servisi modova učenja                 | I.Dundnović                        |
+| 11 | - ažurirane relacije                              | M.Saraga                           |
+|    | -ažuirarano praćenje učenja                       | M.Saraga, I.Periša                 |
+|    | -implementiran mod prijevod na frontendu          | L.Lužaić                           |
+| 12 | -izvršeni posljednji testni primjeri komponenata  | I.Dundović                         |
+|    | -napravljen front moda za slušanje                | B.Lešković                         |
+|    | -optimiran rad s rječnikom i rječima              | K.Jularić, I.Periša                |
+|    | -napravljen front moda za govor                   | B.Lešković                         |
+|    | -ažuriran program                                 | I.Periša, I.Dundović               |
+|    | -ažuriranje izgleda stranice                      | L.Lužaić                           |
+|    | -dodatne admin panel funckionalnosti na frontendu | L.Lužaić                           |
+|    | -ažurirana logika modova igranja                  | I.Dundnović                        |
+|    | -ažuriran administrativni rad s rječnikom         | K.Jularić, I.Dundović              |
+|    | -provedeni testovi ispitavanja sustava            | M.Saraga                           |
+|    | -dorađeno čuvanje statistike                      | I. Periša                          |
+|    | -ažuriran speaking način učenja                   | K.Krklec                           |
+|    | -dodavanje statistike na frontendu                | K.Krklec                           |
 
 ---
 
@@ -110,20 +132,32 @@
 
 Broj u tablici predstavlja broj sati, ukoliko je ćelija prazna to znači da član tima nije bio uključen u zadatak
 
-| ZADATAK                        | I. Periša | I. Dundović | K. Krklec | M. Saraga | B. Lešković | K. Jularić | L. Lužaić |
-|--------------------------------|-----------|-------------|-----------|-----------|-------------|------------|-----------|
-| Upravljanje projektom          | 15        |             |           |           |             |            |           |
-| Opis projektnog zadatka        |           | 4           |           |           |             |            |           |
-| Analiza zahtjeva               | 2         | 8           |           |           |             |            |           |
-| Specifikacije zahtjeva sustava | 2         | 10          |           |           |             |            | 10        |
-| Arhitektura i dizajn sustava   |           |             |           | 6         | 12          | 5          |           |
-| Sekvencijski dijagrami         |           | 8           |           |           |             |            | 8         |
-| Ostali dijagrami               |           | 6           |           | 4         |             | 12         | 8         |
-| Baza podataka                  | 1         |             |           | 25        |             | 4          |           |
-| Dokumentacija - ostalo         | 2         | 2           | 6         | 4         | 3           | 3          |           |
-| Rad na frontend                |           |             | 40        |           | 8           |            | 15        |
-| Rad na backend                 | 40        | 8           |           | 2         |             | 16         |           |
-| Dizajn aplikacije              |           |             | 1         |           | 18          | 1          | 1         |
-| Deployment                     | 6         |             |           |           |             | 2          | 1         |
-| Dnevnik sastajanja             | 5         | 6           | 6         | 4         | 4           | 5          | 6         |
+| ZADATAK                         | I. Periša | I. Dundović | K. Krklec | M. Saraga | B. Lešković | K. Jularić | L. Lužaić |
+|---------------------------------|-----------|-------------|-----------|-----------|-------------|------------|-----------|
+| Upravljanje projektom           | 22        |             | 2         |           |             |            |           |
+| Opis projektnog zadatka         |           | 4           |           |           |             |            |           |
+| Analiza zahtjeva                | 1         | 8           |           |           |             |            |           |
+| Specifikacije zahtjeva sustava  | 2         | 8           |           |           |             |            | 8         |
+| Arhitektura i dizajn sustava    |           |             |           | 9         | 12          | 5          |           |
+| Sekvencijski dijagrami          |           | 8           |           |           |             |            | 8         |
+| Ostali dijagrami                |           | 6           |           | 4         |             | 12         | 8         |
+| Ispitivanje programsko rješenja |           | 6           |           | 7         | 1           | 6          |           |
+| Baza podataka                   | 4         |             |           | 25        |             | 5          |           |
+| Dokumentacija - ostalo          | 3         | 4           | 3         | 6         | 10          | 3          |           |
+| Rad na frontend                 |           |             | 48        |           | 13          |            | 30        |
+| Rad na backend                  | 41        | 16          |           | 4         |             | 25         |           |
+| Dizajn aplikacije               |           |             | 3         |           | 20          |            | 5         |
+| Deployment                      | 8         | 2           | 3         | 1         | 1           | 3          | 2         |
+| Dnevnik sastajanja              | 4         | 3           | 4         | 4         | 2           | 4          | 4         |
+
+---
+
+## Dijagram pregleda promjena
+<img width="900" height="" alt="Screenshot 2026-01-23 134338" src="https://github.com/user-attachments/assets/c3b03354-d9b7-4b6e-9d43-372390e680f9" />
+<img width="900" height="" alt="Screenshot 2026-01-23 134352" src="https://github.com/user-attachments/assets/095f1491-422f-474d-a20a-7bbe7824c491"/>
+
+## Kjučni izazovi i rješenja
+* Zaključno
+* Opis izazova: Najviše izazova se pojavilo pred kraj finalne predaje, kada je krenulo testiranje aplikacije. Uočili smo nekolicinu problema povezanosti frontenda i backenda, pri čemu smo morali mijenjati logiku za koju smo prije uspostavili da je valjana
+* Rješenja: Rješenja problema je bila komunikacija među članovima. Krenuli smo zajedno popravljati probleme kao bih više ljudi moglo razumijeti zašto se neka funkcionalnost izvršava na određeni način. 
 
