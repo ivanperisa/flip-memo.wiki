@@ -159,5 +159,5 @@ Broj u tablici predstavlja broj sati, ukoliko je ćelija prazna to znači da čl
 ## Kjučni izazovi i rješenja
 * Zaključno
 * Opis izazova: Najviše izazova se pojavilo pred kraj finalne predaje, kada je krenulo testiranje aplikacije. Uočili smo nekolicinu problema povezanosti frontenda i backenda, pri čemu smo morali mijenjati logiku za koju smo prije uspostavili da je valjana
-* Rješenja: Rješenja problema je bila komunikacija među članovima. Krenuli smo zajedno popravljati probleme kao bih više ljudi moglo razumijeti zašto se neka funkcionalnost izvršava na određeni način. 
+* Rješenja: Rješenja problema je bila komunikacija među članovima. Krenuli smo zajedno popravljati probleme kao bih više ljudi moglo razumjeti zašto se neka funkcionalnost izvršava na određeni način. 
 
